@@ -4,3 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+rasn = "0.30.0"
+rasn-its = "0.30.0"
