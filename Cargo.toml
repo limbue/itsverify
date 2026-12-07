@@ -4,5 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+p256 = "0.14.0"
 rasn = "0.30.0"
 rasn-its = "0.30.0"
+sha2 = "0.11.3"
